@@ -1,0 +1,40 @@
+# Dependencias y build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.err
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+vite.log
+vite.err
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Cachés y cobertura
+.cache/
+.vite/
+coverage/
+.turbo/
+
+# Respaldos (viven fuera de este proyecto)
+_respaldos/
+*.bak
+*.zip

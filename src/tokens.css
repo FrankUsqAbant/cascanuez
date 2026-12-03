@@ -1,0 +1,49 @@
+/* Tokens del Figma de Artemisa (01 Sistema 1:2, handoff 11:763): primitivos, modos Crema / Bosque, medidas, tipografía y sombras. */
+:root {
+  /* Primitivos */
+  --bosque-950: #14261D; --bosque-900: #1F3A2E; --bosque-700: #2F5442; --bosque-500: #5E7D6B; --bosque-300: #A8BBAD;
+  --salvia-200: #E1E4DD; --salvia-300: #CDD3C8;
+  --crema-50: #F8F3EA; --crema-100: #F1E8D8;
+  --durazno-300: #FED3C3; --durazno-400: #F4B9A3;
+  --oliva-600: #7B6335; --oliva-700: #5E4B26;
+  --tinta-900: #232A25; --tinta-600: #4F5A52;
+  --blanco: #FFFFFF;
+
+  /* Espacio y radios (Medidas) */
+  --e-4: 4px; --e-8: 8px; --e-12: 12px; --e-16: 16px; --e-24: 24px; --e-32: 32px; --e-48: 48px; --e-64: 64px; --e-96: 96px; --e-128: 128px;
+  --r-4: 4px; --r-12: 12px; --r-20: 20px; --r-arco: 999px;
+
+  /* Fuentes (autoalojadas, OFL) */
+  --f-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --f-sans: 'Karla', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout: escritorio 1440, márgenes 64, contenido 1312 */
+  --max: 1312px;
+  --gutter: 64px;
+  --banner-h: 36px;
+  --cab-h: 89px;
+  --top-h: calc(var(--banner-h) + var(--cab-h));
+  --barra-h: 0px;
+
+  /* Sombras (estilos de efecto) */
+  --sombra-hoja: 0 -8px 32px rgba(20, 38, 28, 0.22);
+  --sombra-etiqueta: 0 12px 28px -8px rgba(20, 38, 28, 0.14);
+
+  /* Movimiento (lógica 11:708 §7) */
+  --dur-hover: 150ms;
+  --dur-hoja: 250ms;
+}
+@media (max-width: 1099px) { :root { --gutter: 40px; } }
+@media (max-width: 767px) { :root { --gutter: 24px; --banner-h: 36px; --cab-h: 69px; } }
+
+/* Modos semánticos (colección «Color semántico») */
+[data-modo='crema'] {
+  --bg: var(--crema-50); --bg-alt: var(--salvia-200); --fg: var(--tinta-900); --fg-muted: var(--tinta-600);
+  --acento: var(--oliva-700); --linea: var(--salvia-300); --cta-bg: var(--bosque-900); --cta-fg: var(--crema-50);
+  --foco: var(--oliva-600);
+}
+[data-modo='bosque'] {
+  --bg: var(--bosque-900); --bg-alt: var(--bosque-950); --fg: var(--crema-50); --fg-muted: var(--bosque-300);
+  --acento: var(--durazno-300); --linea: var(--bosque-700); --cta-bg: var(--durazno-300); --cta-fg: var(--tinta-900);
+  --foco: var(--durazno-300);
+}

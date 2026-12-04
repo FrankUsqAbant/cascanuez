@@ -72,7 +72,7 @@ export function Cabecera() {
           <Boton tipo="durazno" href={NEGOCIO.deliver} externo ancho>Pedir en Deliver Cajamarca</Boton>
           <Boton tipo="linea-clara" href={NEGOCIO.rappi} externo ancho>Pedir en Rappi</Boton>
         </div>
-        <p className="t-cuerpo-s menu__pie">{NEGOCIO.direccion}, {NEGOCIO.ciudad} · horario por confirmar</p>
+        <p className="t-cuerpo-s menu__pie">{NEGOCIO.direccion}, {NEGOCIO.ciudad} · horario: consultar</p>
       </div>
     </header>
   );

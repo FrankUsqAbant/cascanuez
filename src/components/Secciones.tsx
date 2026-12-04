@@ -129,10 +129,10 @@ export function Visitanos() {
         <div className="visitanos__datos">
           <Antetitulo num="05">Visítanos</Antetitulo>
           <h2 id="visitanos-titulo" className="t-display-m" data-reveal>{NEGOCIO.direccion}</h2>
-          <p className="t-cuerpo-l muted" data-reveal>A media cuadra de la Plaza de Armas, Cajamarca. Número de puerta por confirmar<span className="solo-esc">: otras fuentes indican 548.</span><span className="solo-mov"> (otras fuentes: 548).</span></p>
+          <p className="t-cuerpo-l muted" data-reveal>A media cuadra de la Plaza de Armas, Cajamarca.</p>
           <dl className="vdatos" data-reveal>
-            <Dato k="Horario" v="Por confirmar" nota="Las fuentes publicadas no coinciden; el local confirmará apertura y cierre." notaSoloEsc />
-            <Dato k="Teléfono" v={NEGOCIO.telefono} nota="Por confirmar con el local." />
+            <Dato k="Horario" v="Consulta por teléfono" />
+            <Dato k="Teléfono" v={NEGOCIO.telefono} />
             <Dato k="Delivery" v="Deliver Cajamarca · Rappi" nota="Deliver: lun–dom 10:00–22:00, envío desde S/ 4,90." />
             <Dato k="Redes" v="Facebook · 8.351 seguidores" />
           </dl>
@@ -146,7 +146,6 @@ export function Visitanos() {
           <span className="acento"><IcoPin /></span>
           <div className="ubicacion__coord">
             <p className="t-italica-m">Centro histórico de Cajamarca</p>
-            <p className="t-ui-s muted">{NEGOCIO.coords}</p>
           </div>
           <hr className="ubicacion__filete" />
           <ul className="notas">
@@ -176,17 +175,17 @@ export function Pie() {
             <p className="t-italica-s muted">{NEGOCIO.lema}</p>
           </div>
           <p className="t-cuerpo-s muted solo-mov-b pie__resumen">
-            <a href={NEGOCIO.mapa} target="_blank" rel="noopener noreferrer">{NEGOCIO.direccion}</a>, {NEGOCIO.ciudad} · Horario por confirmar<br />
+            <a href={NEGOCIO.mapa} target="_blank" rel="noopener noreferrer">{NEGOCIO.direccion}</a>, {NEGOCIO.ciudad} · Horario: consultar<br />
             <a href={NEGOCIO.deliver} target="_blank" rel="noopener noreferrer">Deliver Cajamarca</a> · <a href={NEGOCIO.rappi} target="_blank" rel="noopener noreferrer">Rappi</a> · <a href={NEGOCIO.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
           </p>
           <div className="pie__cols solo-esc-b">
-            <div><p className="t-etq-m acento">Visítanos</p><ul className="t-cuerpo-s muted"><li><a href={NEGOCIO.mapa} target="_blank" rel="noopener noreferrer">{NEGOCIO.direccion}</a></li><li>{NEGOCIO.ciudad}</li><li>Horario por confirmar</li></ul></div>
+            <div><p className="t-etq-m acento">Visítanos</p><ul className="t-cuerpo-s muted"><li><a href={NEGOCIO.mapa} target="_blank" rel="noopener noreferrer">{NEGOCIO.direccion}</a></li><li>{NEGOCIO.ciudad}</li><li>Horario: consultar</li></ul></div>
             <div><p className="t-etq-m acento">Pide</p><ul className="t-cuerpo-s muted"><li><a href={NEGOCIO.deliver} target="_blank" rel="noopener noreferrer">Deliver Cajamarca</a></li><li><a href={NEGOCIO.rappi} target="_blank" rel="noopener noreferrer">Rappi</a></li></ul></div>
             <div><p className="t-etq-m acento">Síguenos</p><ul className="t-cuerpo-s muted"><li><a href={NEGOCIO.facebook} target="_blank" rel="noopener noreferrer">Facebook</a></li></ul></div>
           </div>
         </div>
         <div className="pie__legal t-ui-s muted">
-          <p>© 2026 {NEGOCIO.razonSocial} · RUC {NEGOCIO.ruc} · datos de ejemplo</p>
+          <p>© 2026 Cascanuez · Café, pastelería y salón de té</p>
           <p><a href={NEGOCIO.demoUrl} target="_blank" rel="noopener noreferrer">Demo de diseño por abanto.dev · no es el sitio oficial</a></p>
         </div>
       </div>

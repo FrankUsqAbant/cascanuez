@@ -100,7 +100,7 @@ export function Vitrina() {
             {POSTRES_TEMPORADA.map((p) => (
               <li key={p.nombre} className="arco" data-arco>
                 {FOTO_POSTRE[p.nombre] ? <span className="arco__foto" aria-hidden="true"><img src={asset(`img/${FOTO_POSTRE[p.nombre]}.webp`)} alt="" width="720" height="720" loading="lazy" /></span> : <Ramita w={16} h={25} className="arco__ramita" />}
-                <span className="t-etq-s muted">De la carta · foto referencial</span>
+                <span className="t-etq-s muted">Foto referencial</span>
                 <span className="arco__nombre t-italica-m">{p.nombre}</span>
                 <span className="arco__precio t-cifra-l">{p.precio.replace(' ', '\u2009')}</span>
               </li>

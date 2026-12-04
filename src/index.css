@@ -409,5 +409,5 @@ html.motion-on [data-reveal], html.motion-on [data-hero-in] { visibility: hidden
 .foto-ref { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--crema-50); background: rgb(0 0 0 / .45); padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
 .arco { position: relative; overflow: hidden; }
 .arco > :not(.arco__foto) { position: relative; z-index: 1; }
-.arco__foto { position: absolute; inset: 0 0 34% 0; -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+.arco__foto { position: absolute; inset: 0 0 46% 0; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .arco__foto img { width: 100%; height: 100%; object-fit: cover; }

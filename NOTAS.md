@@ -67,3 +67,6 @@ Figma de Artemisa: https://www.figma.com/design/Fw8wJC9l7kNO81kSTNeJnz
 - `postre-crepe.webp`: Pixabay https://pixabay.com/photos/pancakes-crepe-pancake-s%C3%BCsspeise-2020863/ (autor RitaE, licencia Pixabay). Foto REFERENCIAL, no es del local.
 - `postre-profiterol.webp`: Pixabay https://pixabay.com/photos/cake-pastry-profiteroles-chocolate-50931/ (autor Holgi, licencia Pixabay). Foto REFERENCIAL, no es del local.
 Reemplazar por fotos del local cuando las entregue.
+
+## Fotos REALES (3-dic-2026, OK de Frank)
+Reemplazan a las de Pixabay (mismos nombres de archivo): hero = torta de chocolate con flores; arcos = torta rosa, torta de flores blancas, torta blanca. Fuente: Facebook oficial facebook.com/cascanuezcajamarca (fotos de la página, 1081-1248 px). Etiqueta en los arcos: «Tortas de la casa» (no son los postres nombrados).

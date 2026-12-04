@@ -25,8 +25,8 @@ export function Hero() {
         <div className="hero__arco" data-hero-arco>
           {/* Logo oficial de Cascanuez (avatar de su página de Facebook, mismo archivo que usa Deliver). Frank aprobó publicarlo; el permiso del negocio sigue pendiente. */}
           <div className="hero__arco-img">
-            <img src={asset('img/te-hero.webp')} alt="Tetera de vidrio con infusión servida junto a tazas" width="840" height="1080" fetchPriority="high" />
-            <span className="foto-ref">Foto referencial</span>
+            <img src={asset('img/te-hero.webp')} alt="Torta de chocolate de Cascanuez decorada con flores y figuras de colores pastel" width="840" height="1080" fetchPriority="high" />
+            <span className="foto-ref">Foto del local</span>
           </div>
         </div>
         <div className="hero__datos">

@@ -82,6 +82,8 @@ export function Carta() {
 }
 
 /** 04 · Vitrina (modo Bosque): tres postres con precio en arcos + vitrina del día con «Consultar». Sin fotos: no hay fotos propias de producto. */
+const FOTO_POSTRE: Record<string, string> = { 'Cheese cake cascanuez': 'postre-cheesecake', 'Crep roll mango': 'postre-crepe', 'T. profiterol chocolate': 'postre-profiterol' };
+
 export function Vitrina() {
   return (
     <section id="vitrina" className="vitrina" data-modo="bosque" aria-labelledby="vitrina-titulo">
@@ -97,8 +99,8 @@ export function Vitrina() {
           <ul className="arcos" aria-label="Postres de la carta de temporada">
             {POSTRES_TEMPORADA.map((p) => (
               <li key={p.nombre} className="arco" data-arco>
-                <Ramita w={16} h={25} className="arco__ramita" />
-                <span className="t-etq-s muted">De la carta de temporada</span>
+                {FOTO_POSTRE[p.nombre] ? <span className="arco__foto" aria-hidden="true"><img src={asset(`img/${FOTO_POSTRE[p.nombre]}.webp`)} alt="" width="720" height="720" loading="lazy" /></span> : <Ramita w={16} h={25} className="arco__ramita" />}
+                <span className="t-etq-s muted">De la carta · foto referencial</span>
                 <span className="arco__nombre t-italica-m">{p.nombre}</span>
                 <span className="arco__precio t-cifra-l">{p.precio.replace(' ', '\u2009')}</span>
               </li>

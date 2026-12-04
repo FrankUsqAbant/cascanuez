@@ -60,3 +60,10 @@ Figma de Artemisa: https://www.figma.com/design/Fw8wJC9l7kNO81kSTNeJnz
 
 ## QA
 - Las capturas, comparativas y el registro de QA se guardaron fuera de este repositorio (carpeta interna del equipo).
+
+## Fotos referenciales (Pixabay, 3-dic-2026, OK de Frank)
+- `te-hero.webp`: Pixabay https://pixabay.com/photos/tea-korea-herb-tea-tea-room-4044270/ (autor allybally4b, licencia Pixabay). Foto REFERENCIAL, no es del local.
+- `postre-cheesecake.webp`: Pixabay https://pixabay.com/photos/cake-cheesecake-cinnamon-sticks-1869227/ (autor Pexels, licencia Pixabay). Foto REFERENCIAL, no es del local.
+- `postre-crepe.webp`: Pixabay https://pixabay.com/photos/pancakes-crepe-pancake-s%C3%BCsspeise-2020863/ (autor RitaE, licencia Pixabay). Foto REFERENCIAL, no es del local.
+- `postre-profiterol.webp`: Pixabay https://pixabay.com/photos/cake-pastry-profiteroles-chocolate-50931/ (autor Holgi, licencia Pixabay). Foto REFERENCIAL, no es del local.
+Reemplazar por fotos del local cuando las entregue.
